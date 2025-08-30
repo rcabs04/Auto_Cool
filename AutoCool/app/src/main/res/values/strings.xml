@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AutoCool</string>
+
+    <!-- Mode options -->
+    <string-array name="mode_options">
+        <item>Cool</item>
+        <item>Dry</item>
+        <item>Fan</item>
+        <item>Auto</item>
+        <item>Sleep</item>
+    </string-array>
+
+    <!-- Fan speed options -->
+    <string-array name="fan_speed_options">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Auto</item>
+    </string-array>
+</resources>
